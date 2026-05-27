@@ -40,7 +40,7 @@ namespace ENCAPSULATION3
         {
             patient p = new patient("ravi", 25);
             p.Medicalhistory = "diabetic";
-            p.IsEligibleforSurgery();
+           Console.WriteLine("is eligible or not we are checking"+ p.IsEligibleforSurgery());
             Console.WriteLine($"patient name is {p.Name} age is{p.Age}");
 
         }
